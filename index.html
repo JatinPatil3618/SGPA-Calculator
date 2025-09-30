@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Result Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Student Result Calculator (6 Subjects)</h2>
+
+    <div class="row">
+      <label>Application No:</label>
+      <input type="text" id="appNo" placeholder="e.g., APP123">
+    </div>
+
+    <div class="row">
+      <label>Roll No:</label>
+      <input type="text" id="rollNo" placeholder="e.g., 18CS001">
+    </div>
+
+    <div class="row">
+      <label>Name:</label>
+      <input type="text" id="name" placeholder="Student name">
+    </div>
+
+    <h3>Enter Marks</h3>
+
+    <div class="row"><label>MATHS:</label><input type="number" id="sub1" min="0"></div>
+    <div class="row"><label>DSA:</label><input type="number" id="sub2" min="0"></div>
+    <div class="row"><label>FSD:</label><input type="number" id="sub3" min="0"></div>
+    <div class="row"><label>ML:</label><input type="number" id="sub4" min="0"></div>
+    <div class="row"><label>RM:</label><input type="number" id="sub5" min="0"></div>
+    <div class="row"><label>MAOM:</label><input type="number" id="sub6" min="0"></div>
+
+    <div class="row">
+      <label>Total Marks for each subject:</label>
+      <input type="number" id="total" value="100" min="1">
+    </div>
+
+    <div id="controls">
+      <button id="calcBtn">Calculate Result</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <div id="result" aria-live="polite"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
